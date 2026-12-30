@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10181c">
+  <meta name="description" content="BREWSPOT: temukan coffee shop di kawasan Rumbai dari data publik, dengan rekomendasi dan perhitungan Aljabar Matriks yang transparan.">
+  <title>BREWSPOT — Temukan tempat yang cocok</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310181c'/%3E%3Cpath d='M16 22h28v16a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z' fill='%23FFFFFF'/%3E%3Cpath d='M44 25h5a7 7 0 0 1 0 14h-5' fill='none' stroke='%23FFFFFF' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="vendor/leaflet/leaflet.js"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/brewspot_math.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/recommendation.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/map.js"></script>
+  <script defer src="js/matrix-page.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/" aria-label="BREWSPOT, beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h12v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/><path d="M16 9h2a3 3 0 0 1 0 6h-2M7 3v2m4-2v2M3 22h16"/></svg>
+        </span>
+        <span>BREW<span class="brand-accent">SPOT</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="#/" data-nav="home">Beranda</a>
+        <a class="nav-link" href="#/recommendations" data-nav="recommendations">Rekomendasi</a>
+        <a class="nav-link" href="#/explore" data-nav="explore">Jelajahi</a>
+        <a class="nav-link" href="#/matrix" data-nav="matrix">Perhitungan</a>
+      </nav>
+      <span class="header-badge"><span aria-hidden="true">◌</span> Coffee shop Rumbai</span>
+    </div>
+  </header>
+
+  <main id="main-content" class="container" tabindex="-1">
+    <div class="loading-state" role="status">
+      <span class="loading-dot" aria-hidden="true"></span>
+      <h1>Menyiapkan pilihan tempatmu</h1>
+      <p class="muted">Membaca profil dan penilaian dari dataset CSV.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a class="footer-brand" href="#/">BREWSPOT</a><p>Kopi, tempat, dan pilihan yang lebih personal.</p></div>
+      <div><p>Proyek Aljabar Matriks · Wilayah sasaran Rumbai, Pekanbaru.</p><p class="muted">Profil memakai sumber publik; sebagian informasi belum tersedia. Penilaian latihan di halaman Matriks adalah simulasi.</p></div>
+      <a href="#/matrix" class="text-link">Lihat cara kami menghitung <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Navigasi mobile">
+    <a class="nav-link" href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3zM9 20v-7h6v7"/></svg><span>Beranda</span></a>
+    <a class="nav-link" href="#/recommendations" data-nav="recommendations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/></svg><span>Rekomendasi</span></a>
+    <a class="nav-link" href="#/explore" data-nav="explore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/></svg><span>Jelajahi</span></a>
+    <a class="nav-link" href="#/matrix" data-nav="matrix"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3H3v18h3m12-18h3v18h-3M8 8h2m4 0h2M8 16h2m4 0h2"/></svg><span>Matriks</span></a>
+  </nav>
+
+  <div id="app-announcement" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <noscript><div class="container notice">Aktifkan JavaScript agar BREWSPOT dapat membaca CSV dan menghitung rekomendasi.</div></noscript>
+</body>
+</html>

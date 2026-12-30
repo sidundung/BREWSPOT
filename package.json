@@ -1,0 +1,15 @@
+{
+  "name": "brewspot-student-project",
+  "version": "1.3.0",
+  "private": true,
+  "description": "BREWSPOT Rumbai: data publik + asumsi akademik, foto lokal via CSV",
+  "scripts": {
+    "start": "node server.js",
+    "test:math": "node tests/math.test.js",
+    "test:data": "node tests/data-engine.test.js",
+    "test:ui": "node tests/ui.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

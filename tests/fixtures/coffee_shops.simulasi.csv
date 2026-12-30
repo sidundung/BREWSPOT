@@ -1,0 +1,7 @@
+coffee_shop_id,name,address,latitude,longitude,public_rating,public_review_count,avg_price_idr,price_sample_size,wifi,power_outlets,air_conditioning,parking,non_smoking_area,atmosphere_tags,notes,data_status,source_name,source_url,collected_at,generated_at
+CS001,Coffee Shop Simulasi A,"Alamat simulasi A, bukan alamat nyata",0.600000,101.420000,4.0,120,20000,3,1,0,0,1,1,tenang;santai,Profil simulasi lengkap,simulasi,Simulasi akademik BREWSPOT,,,2026-12-30
+CS002,Coffee Shop Simulasi B,"Alamat simulasi B, bukan alamat nyata",0.615000,101.430000,4.5,250,25000,3,1,1,1,1,1,tenang;diskusi,Profil simulasi lengkap,simulasi,Simulasi akademik BREWSPOT,,,2026-12-30
+CS003,Coffee Shop Simulasi C,"Alamat simulasi C, bukan alamat nyata",0.630000,101.440000,5.0,12,30000,3,0,1,1,1,1,ramai;diskusi,Contoh rating tinggi dengan sedikit ulasan,simulasi,Simulasi akademik BREWSPOT,,,2026-12-30
+CS004,Coffee Shop Simulasi D,"Alamat simulasi D, bukan alamat nyata",0.605000,101.450000,4.2,90,18000,3,1,1,0,0,0,ramai;santai,Contoh parkir tidak tersedia,simulasi,Simulasi akademik BREWSPOT,,,2026-12-30
+CS005,Coffee Shop Simulasi E,"Alamat simulasi E, bukan alamat nyata",0.625000,101.410000,4.6,180,35000,3,1,1,1,1,1,tenang;santai,Contoh harga lebih tinggi,simulasi,Simulasi akademik BREWSPOT,,,2026-12-30
+CS006,Coffee Shop Simulasi F,"Alamat simulasi F, bukan alamat nyata",0.640000,101.425000,,0,,,1,0,,1,1,tenang;diskusi,Rating publik; harga; dan AC belum diketahui,simulasi,Simulasi akademik BREWSPOT,,,2026-12-30

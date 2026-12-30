@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+<title id="title">Ilustrasi secangkir kopi</title><desc id="desc">Ilustrasi generik untuk menggantikan foto coffee shop yang belum dimiliki</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#d5ebdb"/><stop offset="1" stop-color="#f4f7e9"/></linearGradient></defs>
+<rect width="960" height="640" fill="url(#bg)"/><circle cx="200" cy="116" r="180" fill="#c8e2d1" opacity=".7"/>
+<ellipse cx="482" cy="508" rx="265" ry="39" fill="#9bb6a8" opacity=".32"/>
+<path d="M320 237h300v165c0 82-65 142-150 142s-150-60-150-142Z" fill="#ffffff" stroke="#3f6d59" stroke-width="17"/>
+<path d="M619 278h63c98 0 98 135 0 135h-63" fill="none" stroke="#3f6d59" stroke-width="21"/>
+<ellipse cx="470" cy="234" rx="150" ry="38" fill="#593829" stroke="#3f6d59" stroke-width="14"/>
+<path d="M412 172c-36-40 21-56 0-111M482 175c-36-40 21-56 0-111M550 174c-36-40 21-56 0-111" fill="none" stroke="#64836b" stroke-width="16" stroke-linecap="round" opacity=".7"/>
+<text x="480" y="605" font-family="Arial, sans-serif" font-size="26" fill="#315b49" text-anchor="middle" letter-spacing="3">ILUSTRASI · BUKAN FOTO TEMPAT</text>
+</svg>
